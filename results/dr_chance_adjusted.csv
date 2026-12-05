@@ -1,0 +1,4 @@
+task,scope,n_configs,best_cfg,best_sel_acc,best_test_acc,best_wh,cheapest_wh,cheapest_test_acc,E90_pct,E90_cfg,E90_test_acc,E95_pct,E95_cfg,E95_test_acc,E99_pct,E99_cfg,E99_test_acc,E_within1pt_pct,E_within2pt_pct,knee_cfg,knee_E_pct,knee_acc_pct_of_best,fit_err_inf,fit_exp_c,fit_r2
+tabular,ALL configs pooled,14,RandomForest/100.0,91.108,91.071,0.138,0.003,79.518,10.352,RandomForest/10.0,89.131,10.352,RandomForest/10.0,89.131,100.0,RandomForest/100.0,91.071,30.126,30.126,RandomForest/3.0,3.364,86.189,60.715,0.14,0.039
+text,ALL configs pooled,18,BERT-base/2.0,92.527,92.205,2.948,0.018,82.69,1.496,BERT-mini/0.25,87.25,5.966,BERT-mini/1.0,89.655,52.032,DistilBERT/2.0,91.91,49.967,12.983,BERT-mini/0.25,1.496,92.872,28.479,0.224,0.74
+vision,ALL configs pooled,12,ResNet18-w1.0/16.0,92.696,92.164,4.718,0.245,72.022,11.83,ResNet18-w0.25/8.0,85.384,23.657,ResNet18-w0.25/16.0,88.68,100.0,ResNet18-w1.0/16.0,92.164,100.0,41.457,ResNet18-w0.25/4.0,5.921,85.068,11.86,0.629,0.577
